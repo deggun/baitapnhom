@@ -1,0 +1,263 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|c:\\users\\dell\\downloads\\webnangcao1\\quanlybanhang\\quanlybanhang\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|c:\\users\\dell\\downloads\\webnangcao1\\quanlybanhang\\quanlybanhang\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|c:\\users\\dell\\downloads\\webnangcao1\\quanlybanhang\\quanlybanhang\\dmthanhpho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:dmthanhpho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|c:\\users\\dell\\downloads\\webnangcao1\\quanlybanhang\\quanlybanhang\\thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|c:\\users\\dell\\downloads\\webnangcao1\\quanlybanhang\\quanlybanhang\\thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|c:\\users\\dell\\downloads\\webnangcao1\\quanlybanhang\\quanlybanhang\\danhmuchoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:danhmuchoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|c:\\users\\dell\\downloads\\webnangcao1\\quanlybanhang\\quanlybanhang\\danhmuchoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:danhmuchoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\danhmucchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:danhmucchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\danhmucnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:danhmucnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\danhmucnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:danhmucnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|c:\\users\\dell\\downloads\\webnangcao1\\quanlybanhang\\quanlybanhang\\danhmucchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:danhmucchitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\danhmucsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:danhmucsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\danhmucsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4957684E-D8BA-4E31-9C19-8339649E26FB}|Quanlybanhang.csproj|solutionrelative:danhmucsanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dangnhap.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Dangnhap.cs",
+              "RelativeDocumentMoniker": "Dangnhap.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Dangnhap.cs",
+              "RelativeToolTip": "Dangnhap.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T02:44:46.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dangnhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Dangnhap.cs",
+              "RelativeDocumentMoniker": "Dangnhap.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Dangnhap.cs [Design]",
+              "RelativeToolTip": "Dangnhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T02:44:42.818Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DMThanhpho.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\DMThanhpho.cs",
+              "RelativeDocumentMoniker": "DMThanhpho.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\DMThanhpho.cs [Design]",
+              "RelativeToolTip": "DMThanhpho.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:45:39.496Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ThongKe.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\ThongKe.cs",
+              "RelativeDocumentMoniker": "ThongKe.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\ThongKe.cs",
+              "RelativeToolTip": "ThongKe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:43:34.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThongKe.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\ThongKe.cs",
+              "RelativeDocumentMoniker": "ThongKe.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\ThongKe.cs [Design]",
+              "RelativeToolTip": "ThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:43:23.283Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Danhmuchoadon.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmuchoadon.cs",
+              "RelativeDocumentMoniker": "Danhmuchoadon.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmuchoadon.cs",
+              "RelativeToolTip": "Danhmuchoadon.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAwwOsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:24:54.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Danhmuchoadon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmuchoadon.cs",
+              "RelativeDocumentMoniker": "Danhmuchoadon.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmuchoadon.cs [Design]",
+              "RelativeToolTip": "Danhmuchoadon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:24:53.822Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Danhmucchitiethoadon.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucchitiethoadon.cs",
+              "RelativeDocumentMoniker": "Danhmucchitiethoadon.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucchitiethoadon.cs [Design]",
+              "RelativeToolTip": "Danhmucchitiethoadon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:21:48.216Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Danhmucchitiethoadon.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucchitiethoadon.cs",
+              "RelativeDocumentMoniker": "Danhmucchitiethoadon.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucchitiethoadon.cs",
+              "RelativeToolTip": "Danhmucchitiethoadon.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAH4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:20:03.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Danhmucnhanvien.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucnhanvien.cs",
+              "RelativeDocumentMoniker": "Danhmucnhanvien.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucnhanvien.cs",
+              "RelativeToolTip": "Danhmucnhanvien.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:39:11.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Danhmucnhanvien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucnhanvien.cs",
+              "RelativeDocumentMoniker": "Danhmucnhanvien.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucnhanvien.cs [Design]",
+              "RelativeToolTip": "Danhmucnhanvien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:39:06.304Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Danhmucsanpham.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucsanpham.cs",
+              "RelativeDocumentMoniker": "Danhmucsanpham.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucsanpham.cs",
+              "RelativeToolTip": "Danhmucsanpham.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAuwNYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:34:04.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Danhmucsanpham.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucsanpham.cs",
+              "RelativeDocumentMoniker": "Danhmucsanpham.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Danhmucsanpham.cs [Design]",
+              "RelativeToolTip": "Danhmucsanpham.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:33:58.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAA5wMUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:33:50.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Dell\\Downloads\\WebNangCao1\\Quanlybanhang\\Quanlybanhang\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T10:01:01.467Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
